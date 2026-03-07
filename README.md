@@ -1,6 +1,7 @@
 <h1 align="center"> LiterAlura App </h1> 
 Este proyecto es una aplicación en Java con **Spring Boot**, **JPA** y **PostgreSQL**, que permite buscar libros por titulo en la API de Gutendex y almacenar los resultados en una base de datos.
 
+
 <em> # Funciones </em>
 
 1. Buscar libros por titulo usando la API
