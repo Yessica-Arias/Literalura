@@ -13,3 +13,4 @@ Este proyecto es una aplicación en Java con **Spring Boot**, **JPA** y **Postgr
 7. Listar cantidad de libros por idioma
 
 
+Proyecto realizado por Yessica Sandrith Arias Tellez
